@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="220" viewBox="0 0 420 220" fill="none">
+  <rect x="1" y="1" width="418" height="218" rx="12" fill="#F6FAFF" stroke="#DCE7F5"/>
+  <g stroke="#6D93D4" stroke-width="2">
+    <path d="M210 108 95 59m115 49 116-49m-116 49L96 169m114-61 114 61m-114-61V39m0 69v73"/>
+  </g>
+  <g fill="#fff" stroke="#9CB4DC" stroke-width="2">
+    <rect x="55" y="42" width="80" height="35" rx="8"/><rect x="285" y="42" width="80" height="35" rx="8"/>
+    <rect x="55" y="151" width="80" height="35" rx="8"/><rect x="285" y="151" width="80" height="35" rx="8"/>
+    <rect x="170" y="19" width="80" height="35" rx="8"/><rect x="170" y="166" width="80" height="35" rx="8"/>
+  </g>
+  <g fill="#546B8F" font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="middle">
+    <text x="95" y="64">ERP / MES</text><text x="325" y="64">CLOUD</text>
+    <text x="95" y="173">IOT / EDGE</text><text x="325" y="173">ANALYTICS</text>
+    <text x="210" y="41">AI SERVICES</text><text x="210" y="188">SECURITY</text>
+  </g>
+  <g fill="#3977D6">
+    <circle cx="95" cy="59" r="4"/><circle cx="325" cy="59" r="4"/>
+    <circle cx="95" cy="169" r="4"/><circle cx="325" cy="169" r="4"/>
+    <circle cx="210" cy="39" r="4"/><circle cx="210" cy="181" r="4"/>
+  </g>
+  <path d="m210 70 46 25v40l-46 25-46-25V95z" fill="#244E9D"/>
+  <path d="m210 70 46 25-46 26-46-26z" fill="#5F8FE2"/>
+  <path d="m164 95 46 26v39l-46-25z" fill="#356FC7"/>
+  <path d="m256 95-46 26v39l46-25z" fill="#1C438B"/>
+  <circle cx="210" cy="115" r="5" fill="#DCEAFF"/>
+  <path d="M210 105v-10m-9 25-9 5m27-5 9 5m-18-10v20" stroke="#DCEAFF" stroke-width="2" stroke-linecap="round"/>
+</svg>

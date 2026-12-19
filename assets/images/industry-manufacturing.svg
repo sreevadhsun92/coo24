@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" fill="none">
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#B9E6F2"/><stop offset="1" stop-color="#4E82A8"/></linearGradient><linearGradient id="floor" x2="0" y2="1"><stop stop-color="#274C6C"/><stop offset="1" stop-color="#10263F"/></linearGradient></defs>
+  <rect width="480" height="300" fill="url(#bg)"/><circle cx="390" cy="58" r="30" fill="#E9FAFF" opacity=".45"/>
+  <path d="M0 217h480v83H0z" fill="url(#floor)"/><path d="M32 155h104v62H32zm113-44h97v106h-97zm107 34h91v72h-91zm99-23h96v95h-96z" fill="#234365" stroke="#A8D9E8" stroke-width="3"/>
+  <path d="M48 154V91h17v63m111-43V76h17v35m196 11V86h17v36" stroke="#183452" stroke-width="12"/>
+  <path d="M45 175h18v18H45zm32 0h18v18H77zm32 0h18v18h-18zm49-43h18v18h-18zm32 0h18v18h-18zm32 0h18v18h-18zm44 36h18v18h-18zm32 0h18v18h-18zm61-22h18v18h-18zm32 0h18v18h-18z" fill="#75D5E4"/>
+  <path d="m272 207 12-51 17 4-12 47m-17-40-18 17m43-4 18 18" stroke="#F0B44C" stroke-width="8" stroke-linecap="round"/><circle cx="284" cy="156" r="9" fill="#FFD479"/>
+  <path d="M0 220h480" stroke="#77C9DB" stroke-width="3" opacity=".7"/>
+</svg>

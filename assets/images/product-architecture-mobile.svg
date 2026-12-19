@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="370" viewBox="0 0 420 370" fill="none">
+  <defs>
+    <linearGradient id="nerve" x1="20" y1="110" x2="397" y2="210" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#122D55"/>
+      <stop offset="1" stop-color="#214B80"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="18" y1="110" x2="402" y2="110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#48D0C5"/>
+      <stop offset=".52" stop-color="#517DF2"/>
+      <stop offset="1" stop-color="#B45AE8"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="420" height="370" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#17335B" flood-opacity=".1"/>
+    </filter>
+  </defs>
+  <text x="16" y="22" fill="#283B56" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing=".8">COOVUM DIGITAL FOUNDATION</text>
+  <text x="404" y="22" fill="#8290A4" font-family="Arial,sans-serif" font-size="8" font-weight="700" text-anchor="end">CONNECTED BY DESIGN</text>
+
+  <g filter="url(#shadow)">
+    <rect x="16" y="36" width="388" height="58" rx="10" fill="#fff" stroke="#E3EAF3"/>
+  </g>
+  <g stroke="#3976C8" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="27" y="48" width="18" height="17" rx="2.5"/><path d="M31 52h4m4 0h3m-11 4h4m4 0h3m-11 4h4m4 0h3"/>
+    <rect x="104" y="48" width="18" height="17" rx="2.5"/><path d="M108 53h10m-10 4h10"/>
+    <circle cx="191" cy="56" r="8"/><circle cx="191" cy="54" r="2"/><path d="M186 62c1-4 9-4 10 0"/>
+    <circle cx="278" cy="51" r="3"/><path d="M273 63c1-5 9-5 10 0m-5-8v7"/>
+    <path d="M365 46v17m-8-8h16m-14-6 12 12m0-12-12 12"/>
+  </g>
+  <g fill="#34465E" font-family="Arial,sans-serif" font-size="9" font-weight="700" text-anchor="middle">
+    <text x="36" y="82">ERP</text><text x="113" y="82">MES</text><text x="191" y="82">CRM</text>
+    <text x="278" y="82">HRMS</text><text x="365" y="82">VISION AI</text>
+  </g>
+  <path d="M36 94v12h174m77-12v12H210" stroke="#A8B9CD" stroke-width="1.3"/>
+  <path d="m206 102 4 5 4-5" stroke="#3976C8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g filter="url(#shadow)">
+    <rect x="16" y="112" width="388" height="100" rx="13" fill="url(#nerve)"/>
+    <path d="M28 112h3v100h-3a12 12 0 0 1-12-12v-76a12 12 0 0 1 12-12Z" fill="url(#accent)"/>
+  </g>
+  <rect x="31" y="128" width="37" height="37" rx="10" fill="#fff" fill-opacity=".09" stroke="#fff" stroke-opacity=".16"/>
+  <path d="m49.5 133 10 6v11l-10 6-10-6v-11z" stroke="#5CD8D1" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="49.5" cy="144.5" r="2.8" fill="#77E1D8"/>
+  <text x="81" y="137" fill="#8FDCD8" font-family="Arial,sans-serif" font-size="8" font-weight="700" letter-spacing=".8">UNIFIED OPERATIONS &amp; INTELLIGENCE</text>
+  <text x="81" y="161" fill="#fff" font-family="Arial,sans-serif" font-size="20" font-weight="700">Coovum Nerve</text>
+  <text x="31" y="187" fill="#D1DDEC" font-family="Arial,sans-serif" font-size="10">Connect every system, process and plant.</text>
+  <g font-family="Arial,sans-serif" font-size="8" font-weight="700" text-anchor="middle">
+    <rect x="249" y="176" width="42" height="20" rx="10" fill="#fff" fill-opacity=".11" stroke="#fff" stroke-opacity=".16"/>
+    <rect x="297" y="176" width="42" height="20" rx="10" fill="#fff" fill-opacity=".11" stroke="#fff" stroke-opacity=".16"/>
+    <rect x="345" y="176" width="44" height="20" rx="10" fill="#fff" fill-opacity=".11" stroke="#fff" stroke-opacity=".16"/>
+    <text x="270" y="189" fill="#E8F3FF">AI</text><text x="318" y="189" fill="#E8F3FF">IoT</text><text x="367" y="189" fill="#E8F3FF">DATA</text>
+  </g>
+
+  <path d="M210 212v15m0 0H82m128 0h128" stroke="#9DADC0" stroke-width="1.3"/>
+  <path d="m206 223 4 5 4-5" stroke="#3976C8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g filter="url(#shadow)">
+    <rect x="16" y="234" width="124" height="70" rx="10" fill="#fff" stroke="#E4EAF2"/>
+    <rect x="148" y="234" width="124" height="70" rx="10" fill="#fff" stroke="#E4EAF2"/>
+    <rect x="280" y="234" width="124" height="70" rx="10" fill="#fff" stroke="#E4EAF2"/>
+  </g>
+  <circle cx="78" cy="257" r="12" fill="#E4F6F5"/>
+  <path d="M78 251v12m-6-6h12m-10-4 8 8m0-8-8 8" stroke="#218C96" stroke-width="1.4" stroke-linecap="round"/>
+  <circle cx="210" cy="257" r="12" fill="#EFEBFB"/>
+  <path d="m210 249 2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#7658C8"/>
+  <circle cx="342" cy="257" r="12" fill="#E7F5EC"/>
+  <path d="m337 257 3.5 3.5 6-7" stroke="#29865D" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#2D405A" font-family="Arial,sans-serif" font-size="9" font-weight="700" text-anchor="middle">
+    <text x="78" y="286">INDUSTRIAL IoT</text>
+    <text x="210" y="286">AI &amp; ANALYTICS</text>
+    <text x="342" y="286">WORKFLOWS</text>
+  </g>
+  <rect x="16" y="318" width="388" height="34" rx="9" fill="#E8EEF6" stroke="#DCE5EF"/>
+  <circle cx="34" cy="335" r="5" fill="#49BDAE"/>
+  <text x="47" y="339" fill="#43556E" font-family="Arial,sans-serif" font-size="9" font-weight="700">SECURE</text>
+  <circle cx="127" cy="335" r="5" fill="#6688D8"/>
+  <text x="140" y="339" fill="#43556E" font-family="Arial,sans-serif" font-size="9" font-weight="700">SCALABLE</text>
+  <circle cx="244" cy="335" r="5" fill="#8C67D0"/>
+  <text x="257" y="339" fill="#43556E" font-family="Arial,sans-serif" font-size="9" font-weight="700">CLOUD &amp; ON-PREMISE</text>
+</svg>

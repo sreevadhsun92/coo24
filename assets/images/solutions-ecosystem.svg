@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="390" viewBox="0 0 620 390" fill="none">
+  <defs>
+    <linearGradient id="base" x1="120" y1="97" x2="506" y2="302" gradientUnits="userSpaceOnUse"><stop stop-color="#172B70"/><stop offset=".5" stop-color="#2549BA"/><stop offset="1" stop-color="#101F57"/></linearGradient>
+    <linearGradient id="top" x1="168" y1="126" x2="442" y2="237" gradientUnits="userSpaceOnUse"><stop stop-color="#2B5EF0"/><stop offset=".53" stop-color="#893EFF"/><stop offset="1" stop-color="#03BAF1"/></linearGradient>
+    <linearGradient id="loop" x1="248" y1="151" x2="370" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#FC36A5"/><stop offset=".5" stop-color="#9351FC"/><stop offset="1" stop-color="#03BFF0"/></linearGradient>
+    <filter id="glow" x="85" y="71" width="450" height="292" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="17"/></filter>
+    <filter id="shadow" x="89" y="81" width="448" height="286" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feDropShadow dx="0" dy="13" stdDeviation="13" flood-color="#02091D" flood-opacity=".5"/></filter>
+  </defs>
+  <ellipse cx="311" cy="224" rx="194" ry="113" fill="#3268F5" opacity=".23" filter="url(#glow)"/>
+  <ellipse cx="310" cy="223" rx="208" ry="125" stroke="#6884E4" stroke-opacity=".24" stroke-dasharray="3 8"/>
+  <ellipse cx="310" cy="223" rx="161" ry="96" stroke="#6DC8EB" stroke-opacity=".21" stroke-dasharray="2 7"/>
+  <g filter="url(#shadow)">
+    <path d="m151 222 159-86 159 86-159 87-159-87Z" fill="#101D51" stroke="#426EFF" stroke-width="2"/>
+    <path d="m176 211 134-72 134 72-134 74-134-74Z" fill="url(#base)" stroke="#567DFB" stroke-width="2"/>
+    <path d="m202 198 108-58 108 58-108 61-108-61Z" fill="#11234F" stroke="#4E91FF" stroke-width="2"/>
+    <path d="m225 185 85-46 85 46-85 49-85-49Z" fill="url(#top)" opacity=".94"/>
+    <path d="m225 185 85 49 85-49" stroke="#82DFFF" stroke-opacity=".95" stroke-width="2"/>
+  </g>
+  <path d="M277 177c-16-15-39-15-52 0-13 14-13 33 0 47 13 14 35 14 49 0l36-38c14-14 36-14 49 0 13 14 13 33 0 47-13 14-36 14-50 0" stroke="url(#loop)" stroke-linecap="round" stroke-width="17"/>
+  <path d="M275 177c-15-13-36-13-48 1m116 44c-12 11-30 12-43 4" stroke="#fff" stroke-linecap="round" stroke-opacity=".55" stroke-width="2"/>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <g>
+      <circle cx="310" cy="46" r="25" fill="#12275A" stroke="#547AF0" stroke-opacity=".75"/><circle cx="310" cy="46" r="18" fill="#172F6D"/>
+      <path d="M303 46a7 7 0 0 1 14 0v7h-14zm4-10v-3m6 3v-3" stroke="#8DB4FF" stroke-width="2" stroke-linecap="round"/>
+      <text x="310" y="83" fill="#E8EDFF" font-size="10" font-weight="700">AI &amp; ANALYTICS</text>
+    </g>
+    <g>
+      <circle cx="151" cy="108" r="25" fill="#12275A" stroke="#B54DE7" stroke-opacity=".75"/><circle cx="151" cy="108" r="18" fill="#172F6D"/>
+      <path d="M141 108s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7Z" stroke="#D8A5FF" stroke-width="1.8"/><circle cx="151" cy="108" r="2.8" stroke="#D8A5FF" stroke-width="1.8"/>
+      <text x="151" y="146" fill="#E8EDFF" font-size="10" font-weight="700">VISION AI</text>
+    </g>
+    <g>
+      <circle cx="469" cy="108" r="25" fill="#12275A" stroke="#42BFC8" stroke-opacity=".75"/><circle cx="469" cy="108" r="18" fill="#172F6D"/>
+      <path d="M469 96v24m-10-14 10-6 10 6v12l-10 6-10-6v-12Z" stroke="#8CE2DB" stroke-width="1.8" stroke-linejoin="round"/>
+      <text x="469" y="146" fill="#E8EDFF" font-size="10" font-weight="700">ASSET INTELLIGENCE</text>
+    </g>
+    <g>
+      <circle cx="151" cy="286" r="25" fill="#12275A" stroke="#35BACB" stroke-opacity=".75"/><circle cx="151" cy="286" r="18" fill="#172F6D"/>
+      <path d="M151 273v6m0 14v6m13-13h-6m-14 0h-6m18-9-4 4m-10 10-4 4m18 0-4-4m-10-10-4-4" stroke="#81DBE6" stroke-width="2" stroke-linecap="round"/><circle cx="151" cy="286" r="7" stroke="#81DBE6" stroke-width="2"/>
+      <text x="151" y="325" fill="#E8EDFF" font-size="10" font-weight="700">INDUSTRIAL IoT</text>
+    </g>
+    <g>
+      <circle cx="469" cy="286" r="25" fill="#12275A" stroke="#568AF2" stroke-opacity=".75"/><circle cx="469" cy="286" r="18" fill="#172F6D"/>
+      <path d="M459 297h20m-17 0v-13h6v13m3 0v-20h6v20" stroke="#9BBFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="469" y="325" fill="#E8EDFF" font-size="10" font-weight="700">ENTERPRISE</text>
+      <text x="469" y="338" fill="#B7C7E9" font-size="8">MANAGEMENT</text>
+    </g>
+  </g>
+  <g fill="#55D9E5">
+    <circle cx="310" cy="105" r="2"/><circle cx="220" cy="107" r="2"/><circle cx="400" cy="107" r="2"/>
+    <circle cx="204" cy="286" r="2"/><circle cx="416" cy="286" r="2"/><circle cx="310" cy="339" r="2"/>
+  </g>
+  <path d="M310 72v20m-130 28 54 28m278-28-54 28m-279 129 54-28m223 28-54-28" stroke="#6688D8" stroke-opacity=".55" stroke-dasharray="3 5"/>
+</svg>

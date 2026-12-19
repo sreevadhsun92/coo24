@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" fill="none">
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#C9E6F3"/><stop offset="1" stop-color="#789BBA"/></linearGradient><linearGradient id="board" x1="120" y1="66" x2="365" y2="237" gradientUnits="userSpaceOnUse"><stop stop-color="#277F82"/><stop offset="1" stop-color="#164E63"/></linearGradient></defs>
+  <rect width="480" height="300" fill="url(#bg)"/><circle cx="388" cy="55" r="24" fill="#F5FCFF" opacity=".58"/>
+  <path d="M0 233h480v67H0z" fill="#203B57"/><path d="M45 77h390v156H45z" fill="#D9E8ED" stroke="#547A92" stroke-width="4"/>
+  <path d="M68 97h344v119H68z" fill="url(#board)"/>
+  <path d="M79 111h74v87H79z" fill="#143B55" stroke="#63C3C5" stroke-width="3"/><path d="M93 125h46v58H93z" fill="#2A7290" stroke="#9BD9DB" stroke-width="3"/>
+  <path d="M181 112h84v54h-84zm110 0h98v31h-98zm0 49h98v37h-98z" fill="#183F5A" stroke="#70C5C6" stroke-width="3"/>
+  <path d="M184 126h34m12 0h34m-80 22h45m65-25h67m-67 13h51m-51 49h33m16 0h22m-224 9v20m15-20v20m15-20v20m15-20v20" stroke="#A3DCE0" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="283" cy="150" r="9" fill="#F2B861"/><circle cx="354" cy="152" r="6" fill="#9A8AE7"/><circle cx="278" cy="191" r="5" fill="#F2B861"/>
+  <path d="M65 225h350" stroke="#76D1DC" stroke-width="3"/>
+</svg>

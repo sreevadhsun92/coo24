@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="220" viewBox="0 0 420 220" fill="none">
+  <rect x="1" y="1" width="418" height="218" rx="12" fill="#FFFBF6" stroke="#F1E5D8"/>
+  <rect x="1" y="1" width="418" height="29" rx="12" fill="#E39A52"/>
+  <path d="M1 18h418v12H1z" fill="#E39A52"/>
+  <circle cx="18" cy="15" r="4" fill="#fff" fill-opacity=".82"/><circle cx="31" cy="15" r="4" fill="#fff" fill-opacity=".55"/>
+  <rect x="47" y="10" width="95" height="9" rx="4.5" fill="#fff" fill-opacity=".76"/>
+  <rect x="16" y="42" width="270" height="162" rx="7" fill="#2C3442"/>
+  <path d="M16 158c42-40 65-48 103-45 38 3 65-32 99-26 24 4 44 31 68 38v79H16z" fill="#465464"/>
+  <path d="M16 173c48-35 75-28 108-43 33-15 54-2 86-17 33-15 55 6 76 18v73H16z" fill="#667486"/>
+  <path d="M16 189c36-24 75-20 106-32 39-16 76-5 106-18 25-11 42-1 58 7v28H16z" fill="#8893A0"/>
+  <rect x="92" y="83" width="92" height="77" rx="3" stroke="#51D6A7" stroke-width="2"/>
+  <path d="M92 96v-13h13m56 0h13v13m-82 51v13h13m56 0h13v-13" stroke="#51D6A7" stroke-width="3"/>
+  <rect x="96" y="67" width="72" height="13" rx="4" fill="#51D6A7"/>
+  <text x="132" y="76" fill="#112D25" font-family="Arial,sans-serif" font-size="7" font-weight="700" text-anchor="middle">PART DETECTED</text>
+  <rect x="202" y="117" width="59" height="38" rx="3" stroke="#FFA666" stroke-width="2"/>
+  <path d="M202 130v-13h13m33 0h13v13m-59 12v13h13m33 0h13v-13" stroke="#FFA666" stroke-width="3"/>
+  <rect x="197" y="99" width="69" height="13" rx="4" fill="#FFA666"/>
+  <text x="231" y="108" fill="#46260E" font-family="Arial,sans-serif" font-size="7" font-weight="700" text-anchor="middle">CHECK SURFACE</text>
+  <rect x="298" y="42" width="106" height="162" rx="7" fill="#fff" stroke="#F0E5D8"/>
+  <rect x="311" y="55" width="70" height="6" rx="3" fill="#AA9A89"/>
+  <circle cx="351" cy="101" r="23" fill="#FFF2E5"/>
+  <path d="M340 101h22m-11-11v22" stroke="#D7833E" stroke-width="3" stroke-linecap="round"/>
+  <rect x="314" y="135" width="75" height="22" rx="5" fill="#E7F7EF"/>
+  <circle cx="326" cy="146" r="5" fill="#2B9D70"/>
+  <rect x="336" y="143" width="42" height="6" rx="3" fill="#8AB6A0"/>
+  <rect x="314" y="164" width="75" height="22" rx="5" fill="#FFF0E6"/>
+  <circle cx="326" cy="175" r="5" fill="#E3904A"/>
+  <rect x="336" y="172" width="35" height="6" rx="3" fill="#C4A184"/>
+</svg>

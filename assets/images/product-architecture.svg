@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="420" viewBox="0 0 840 420" fill="none">
+  <defs>
+    <linearGradient id="nerve" x1="62" y1="154" x2="780" y2="277" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#122D55"/>
+      <stop offset="1" stop-color="#214B80"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="66" y1="155" x2="776" y2="155" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#48D0C5"/>
+      <stop offset=".52" stop-color="#517DF2"/>
+      <stop offset="1" stop-color="#B45AE8"/>
+    </linearGradient>
+    <linearGradient id="logo" x1="81" y1="185" x2="121" y2="225" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#53D6CE"/>
+      <stop offset="1" stop-color="#558AF2"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="840" height="420" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="7" stdDeviation="9" flood-color="#17335B" flood-opacity=".11"/>
+    </filter>
+  </defs>
+  <text x="40" y="38" fill="#283B56" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.15">ONE CONNECTED DIGITAL FOUNDATION</text>
+  <text x="800" y="38" fill="#8290A4" font-family="Arial,sans-serif" font-size="9" font-weight="700" text-anchor="end" letter-spacing=".65">MODULAR  ·  SECURE  ·  SCALABLE</text>
+  <path d="M40 53h760" stroke="#DDE5F0"/>
+
+  <g filter="url(#shadow)">
+    <rect x="40" y="69" width="760" height="67" rx="13" fill="#fff" stroke="#E3EAF3"/>
+  </g>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <g fill="#32445E" font-size="10" font-weight="700">
+      <text x="116" y="123">ERP</text><text x="268" y="123">MES</text><text x="420" y="123">CRM</text>
+      <text x="572" y="123">HRMS</text><text x="724" y="123">VISION AI</text>
+    </g>
+    <g stroke="#3976C8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="104" y="84" width="24" height="21" rx="3"/><path d="M109 89h5m5 0h8m-13 5h5m5 0h8m-18 5h5m5 0h8"/>
+      <rect x="256" y="84" width="24" height="21" rx="3"/><path d="M261 90h14m-14 5h14m-14 5h9"/>
+      <circle cx="420" cy="94" r="11"/><circle cx="420" cy="92" r="3"/><path d="M413 102c1-5 13-5 14 0"/>
+      <circle cx="572" cy="89" r="4"/><path d="M565 104c1-7 13-7 14 0m-7-10v10"/>
+      <path d="M724 82v24m-12-12h24m-20-8 16 16m0-16-16 16"/>
+    </g>
+  </g>
+
+  <g stroke="#A8B9CD" stroke-width="1.5">
+    <path d="M116 136v17m152-17v17m152-17v17m152-17v17m152-17v17"/>
+  </g>
+  <g stroke="#3976C8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m112 151 4 5 4-5m148 0 4 5 4-5m148 0 4 5 4-5m148 0 4 5 4-5m148 0 4 5 4-5"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="40" y="163" width="760" height="111" rx="16" fill="url(#nerve)"/>
+    <path d="M56 163h3v111h-3a16 16 0 0 1-16-16v-79a16 16 0 0 1 16-16Z" fill="url(#accent)"/>
+  </g>
+  <rect x="67" y="184" width="48" height="48" rx="13" fill="#fff" fill-opacity=".09" stroke="#fff" stroke-opacity=".16"/>
+  <path d="m91 190 13 7.5v15L91 220l-13-7.5v-15z" stroke="url(#logo)" stroke-width="2.3" stroke-linejoin="round"/>
+  <circle cx="91" cy="205" r="3.5" fill="#77E1D8"/>
+  <text x="134" y="191" fill="#8FDCD8" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1.3">UNIFIED OPERATIONS &amp; INTELLIGENCE</text>
+  <text x="134" y="219" fill="#fff" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing=".15">Coovum Nerve</text>
+  <text x="134" y="243" fill="#D1DDEC" font-family="Arial,sans-serif" font-size="11">One intelligent core connecting every business system, process and plant.</text>
+  <g font-family="Arial,sans-serif" font-size="9" font-weight="700" text-anchor="middle">
+    <rect x="558" y="190" width="72" height="27" rx="13.5" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".17"/>
+    <rect x="639" y="190" width="74" height="27" rx="13.5" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".17"/>
+    <rect x="722" y="190" width="60" height="27" rx="13.5" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".17"/>
+    <text x="594" y="207" fill="#E8F3FF">REAL-TIME</text>
+    <text x="676" y="207" fill="#E8F3FF">CONNECTED</text>
+    <text x="752" y="207" fill="#E8F3FF">SECURE</text>
+  </g>
+  <rect x="558" y="231" width="224" height="25" rx="7" fill="#fff" fill-opacity=".06"/>
+  <circle cx="574" cy="243.5" r="3" fill="#56DED0"/>
+  <text x="585" y="247" fill="#C5D5E9" font-family="Arial,sans-serif" font-size="9">One platform. Every operation in sync.</text>
+
+  <path d="M420 274v18" stroke="#9DADC0" stroke-width="1.5"/>
+  <path d="m416 287 4 5 4-5" stroke="#3976C8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g filter="url(#shadow)">
+    <rect x="40" y="300" width="240" height="72" rx="12" fill="#fff" stroke="#E4EAF2"/>
+    <rect x="300" y="300" width="240" height="72" rx="12" fill="#fff" stroke="#E4EAF2"/>
+    <rect x="560" y="300" width="240" height="72" rx="12" fill="#fff" stroke="#E4EAF2"/>
+  </g>
+  <g font-family="Arial,sans-serif">
+    <circle cx="68" cy="336" r="15" fill="#E4F6F5"/>
+    <path d="M68 328v16m-8-8h16m-13-5 10 10m0-10-10 10" stroke="#218C96" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="94" y="332" fill="#2D405A" font-size="10" font-weight="700">INDUSTRIAL CONNECTIVITY</text>
+    <text x="94" y="349" fill="#7B899D" font-size="9">IoT · edge · machines · protocols</text>
+
+    <circle cx="328" cy="336" r="15" fill="#EFEBFB"/>
+    <path d="m328 326 2.4 7.6 7.6 2.4-7.6 2.4-2.4 7.6-2.4-7.6-7.6-2.4 7.6-2.4z" fill="#7658C8"/>
+    <text x="354" y="332" fill="#2D405A" font-size="10" font-weight="700">AI &amp; ANALYTICS</text>
+    <text x="354" y="349" fill="#7B899D" font-size="9">Insights · vision · forecasting</text>
+
+    <circle cx="588" cy="336" r="15" fill="#E7F5EC"/>
+    <path d="m582 336 4 4 8-9" stroke="#29865D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="614" y="332" fill="#2D405A" font-size="10" font-weight="700">WORKFLOWS &amp; DATA</text>
+    <text x="614" y="349" fill="#7B899D" font-size="9">Automation · APIs · data lake</text>
+  </g>
+  <path d="M420 372v13" stroke="#9DADC0" stroke-width="1.5"/>
+  <path d="m416 380 4 5 4-5" stroke="#3976C8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="40" y="392" width="760" height="1" rx=".5" fill="#DDE5EF"/>
+</svg>

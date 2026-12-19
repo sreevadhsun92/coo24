@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="220" viewBox="0 0 420 220" fill="none">
+  <rect x="1" y="1" width="418" height="218" rx="12" fill="#F7FCFA" stroke="#D9ECE5"/>
+  <rect x="1" y="1" width="418" height="29" rx="12" fill="#36A681"/>
+  <path d="M1 18h418v12H1z" fill="#36A681"/>
+  <circle cx="18" cy="15" r="4" fill="#fff" fill-opacity=".82"/><circle cx="31" cy="15" r="4" fill="#fff" fill-opacity=".55"/>
+  <rect x="47" y="10" width="96" height="9" rx="4.5" fill="#fff" fill-opacity=".76"/>
+  <rect x="16" y="42" width="388" height="39" rx="7" fill="#fff" stroke="#E1EEE9"/>
+  <g fill="#A2B6AE"><rect x="30" y="52" width="43" height="5" rx="2.5"/><rect x="111" y="52" width="43" height="5" rx="2.5"/><rect x="192" y="52" width="43" height="5" rx="2.5"/><rect x="273" y="52" width="43" height="5" rx="2.5"/></g>
+  <g fill="#244A3C"><rect x="30" y="62" width="34" height="9" rx="3"/><rect x="111" y="62" width="38" height="9" rx="3"/><rect x="192" y="62" width="28" height="9" rx="3"/><rect x="273" y="62" width="37" height="9" rx="3"/></g>
+  <rect x="16" y="91" width="230" height="113" rx="7" fill="#fff" stroke="#E1EEE9"/>
+  <rect x="29" y="103" width="85" height="6" rx="3" fill="#8BA69C"/>
+  <path d="M31 178h199M31 155h199M31 132h199" stroke="#EAF1ED"/>
+  <path d="m35 167 26-18 25 8 24-24 25 12 25-23 27 9 23-19" stroke="#36A681" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#36A681"><circle cx="61" cy="149" r="3"/><circle cx="110" cy="133" r="3"/><circle cx="160" cy="122" r="3"/><circle cx="207" cy="103" r="3"/></g>
+  <rect x="257" y="91" width="147" height="113" rx="7" fill="#fff" stroke="#E1EEE9"/>
+  <rect x="270" y="103" width="75" height="6" rx="3" fill="#8BA69C"/>
+  <g fill="#DCEFE7"><rect x="270" y="120" width="120" height="22" rx="5"/><rect x="270" y="150" width="120" height="22" rx="5"/><rect x="270" y="180" width="120" height="12" rx="5"/></g>
+  <g fill="#36A681"><circle cx="283" cy="131" r="5"/><circle cx="283" cy="161" r="5"/><circle cx="283" cy="186" r="4"/></g>
+  <g fill="#6F897F"><rect x="294" y="127" width="55" height="5" rx="2.5"/><rect x="294" y="157" width="69" height="5" rx="2.5"/><rect x="294" y="184" width="48" height="4" rx="2"/></g>
+</svg>
